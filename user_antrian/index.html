@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Antrian</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Sistem Antrian</h2>
+    
+    <div class="current-section">
+      <h2>Nomor Antrian Saat Ini</h2>
+      <div id="current-number" class="current">Loading...</div>
+      <button id="next-queue-btn" class="btn btn-primary">Panggil Antrian Berikutnya</button>
+    </div>
+
+    <div class="queue-section">
+      <h2>Daftar Antrian</h2>
+      <ul id="antrian-list" class="list">Loading...</ul>
+      <button id="add-queue-btn" class="btn btn-secondary">Tambah Antrian Baru</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
